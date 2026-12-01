@@ -1,0 +1,1 @@
+{"description":"Salt Road: a one-line game pitch for the make.fun bounty Pitch a Game in One Line","engines":{"node":">=22.18"},"license":"MIT","name":"pitch-a-game-in-one-line","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
